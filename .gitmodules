@@ -1,0 +1,9 @@
+[submodule "event-snap-backend"]
+	path = event-snap-backend
+	url = https://github.com/hawk200545/event-snap-backend
+[submodule "event-snap-frontend"]
+	path = event-snap-frontend
+	url = https://github.com/hawk200545/event-snap-frontend
+[submodule "event-snap-worker"]
+	path = event-snap-worker
+	url = https://github.com/hawk200545/event-snap-worker
